@@ -1,0 +1,58 @@
+# {{name}}的素材库
+
+## 基本信息
+
+- 年龄：{{age}}
+- 背景：{{background}}
+- 职业/现状：{{occupation_status}}
+- 城市：{{city}}
+- 人格/标签：{{personality_tags}}
+
+{{#if core_stories}}
+## 核心故事素材 TOP 10
+
+{{core_stories}}
+{{/if}}
+
+{{#if family}}
+## 家庭关系
+
+{{family}}
+{{/if}}
+
+{{#if career}}
+## 职业经历
+
+{{career}}
+{{/if}}
+
+{{#if growth}}
+## 成长轨迹
+
+{{growth}}
+{{/if}}
+
+{{#if lifestyle}}
+## 生活实践
+
+{{lifestyle}}
+{{/if}}
+
+{{#if quotes_and_references}}
+## 引用人物和书
+
+{{quotes_and_references}}
+{{/if}}
+
+{{#if golden_sentences}}
+## 金句库存
+
+{{golden_sentences}}
+{{/if}}
+
+## 素材使用规则
+
+- 每篇文章至少引用 1-2 个来自本素材库的真实素材
+- 禁止编造经历
+- 所有故事引用标注来源文章（"在《XXX》里写过…"）
+- 新增文章后，提取新素材追加到对应维度
