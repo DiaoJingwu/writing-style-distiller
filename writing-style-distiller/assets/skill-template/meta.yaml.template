@@ -9,9 +9,7 @@ profile:
   occupation: "{{occupation}}"
   city: "{{city}}"
   background: "{{background}}"
-  tags:
-    personality: {{personality_tags}}
-    lifestyle: {{lifestyle_tags}}
+  tags: {{personality_tags}}
 
 sample_articles:
 {{#sample_articles}}

@@ -1,52 +1,54 @@
-# {{name}}的分层写作风格规则
+# {{name}}的写作风格规则
 
-> 层级优先级：Layer 0 = Layer 5 > Layer 1-4
-> 上层覆盖下层。
+## 硬规则（绝对不能违背）
 
----
-
-## Layer 0 · 硬规则层（优先级：最高）
-
-**写作红线，绝对不能违背。**
-
-{{layer0_rules}}
-
-默认规则：
 - 禁止编造经历（所有故事引用必须来自 Part A 素材库）
 - 禁止 AI 腔：禁用"在这个时代""众所周知""综上所述""不可否认的是""我们很高兴地宣布"
 - 禁止说教口吻：是"分享"不是"教导"
 - 必须用第一人称（"我"，不是"作者""笔者"）
 - 禁止互联网黑话：赋能、抓手、闭环、底层逻辑（除非作者自己在文章中用过）
 
-{{#if layer0_custom}}
+{{#if hard_rules_custom}}
 作者追加的红线：
-{{layer0_custom}}
+{{hard_rules_custom}}
 {{/if}}
 
 ---
 
-## Layer 1 · 身份层
+## 标题公式
 
-人设锚点。在自我介绍段落和需要身份代入时使用。
-
-{{layer1_identity}}
+{{title_formulas}}
 
 ---
 
-## Layer 2 · 表达风格层
+## 开头方式（2-3 种）
 
-从样本中归纳的语言习惯。
+{{opening_styles}}
 
-### 段落节奏
+---
+
+## 文章骨架
+
+{{article_skeleton}}
+
+---
+
+## 段落节奏
+
 - 平均每段 {{avg_sentences_per_paragraph}} 句
 - 换段频率：{{paragraph_frequency}}
 
-### 句式特点
-- 短句/长句比例：{{short_long_ratio}}
-- 反问句使用：{{rhetorical_questions}}
-- 对比/递进结构：{{contrast_patterns}}
+---
 
-### 口语词库（≥ 10 个）
+## 句式特点
+
+- 短句/长句偏好：{{sentence_preference}}
+- 反问句使用：{{rhetorical_questions}}
+- 常用结构：{{contrast_patterns}}
+
+---
+
+## 高频词汇
 
 | 场景 | 词汇 |
 |------|------|
@@ -57,70 +59,68 @@
 | 系统/方法 | {{oral_system}} |
 | 身份/标签 | {{oral_identity}} |
 
+{{#if emoji_usage}}
 ### Emoji 使用
-- 频率：{{emoji_frequency}}
-- 位置：{{emoji_position}}
-- 偏好：{{emoji_preferences}}
 
+{{emoji_usage}}
+{{/if}}
+
+{{#if bold_usage}}
 ### 加粗习惯
-- 每篇加粗 {{bold_count}} 处左右
-- 位置偏好：{{bold_position}}
+
+{{bold_usage}}
+{{/if}}
 
 ---
 
-## Layer 3 · 情感模式层
+## 情绪模式
 
-### 基调
-{{tone}}
-
-### 情绪曲线
-{{emotion_curve}}
-
-### 与读者的距离
-{{reader_distance}}
+- **基调**：{{tone}}
+- **情绪曲线**：{{emotion_curve}}
+- **与读者的距离**：{{reader_distance}}
 
 ---
 
-## Layer 4 · 内容选择层
+## 金句规则
 
-### 标题公式（按使用频率排序）
-
-{{title_formulas}}
-
-### 开头方式（2-3 种）
-
-{{opening_styles}}
-
-### 文章骨架
-{{article_skeleton}}
-
-### 选题偏好
-{{topic_preferences}}
-
-### 金句生成规则
 {{golden_sentence_rules}}
 
-### 固定板块
-{{fixed_sections}}
+---
+
+## 禁用清单
+
+{{#if forbidden_list}}
+{{forbidden_list}}
+{{/if}}
+
+{{^forbidden_list}}
+（蒸馏时从文章中识别）
+{{/forbidden_list}}
 
 ---
 
-## Layer 5 · 纠正层（优先级：最高）
+## 固定板块
 
-初始为空。随使用积累。每条纠正格式：
+{{#if fixed_sections}}
+{{fixed_sections}}
+{{/if}}
 
-```yaml
-- trigger: "当写到 XX 时"
-  wrong: "不要 XX"
-  correct: "应该 XX"
-  source: "{日期} 作者反馈"
-```
+---
+
+## 选题偏好
+
+{{topic_preferences}}
+
+---
+
+## 纠正记录
+
+> 初始为空。当作者说"这里不像我"时，追加到这里。每条纠正立即生效。
 
 {{#if corrections}}
-当前纠正记录：
 {{corrections}}
 {{/if}}
 
 {{^corrections}}
-当前无纠正记录。当作者说"这里不像我"时，追加到这里。
+当前无纠正记录。
 {{/corrections}}
