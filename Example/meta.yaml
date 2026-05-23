@@ -1,0 +1,71 @@
+name: "小明"
+slug: "xiaoming"
+created_at: "2026-04-10"
+updated_at: "2026-04-22"
+version: "v3"
+
+profile:
+  age: "28"
+  occupation: "自由职业者/前互联网大厂后端开发"
+  city: "北京"
+  background: "计算机专业，4年大厂经历，现自由开发+写公众号"
+  tags:
+    personality: ["INTJ", "嘴硬心软", "实用主义", "社恐但话痨"]
+    lifestyle: ["极简主义", "咖啡依赖", "坚持记账", "跑步"]
+
+sample_articles:
+  - title: "离职第30天，我赚了3000块"
+    date: "2026-01-15"
+    type: "个人经历"
+  - title: "甲方改了7版需求，最后用了第1版"
+    date: "2026-01-28"
+    type: "职业观察"
+  - title: "我为什么开始写公众号"
+    date: "2026-02-10"
+    type: "个人成长"
+  - title: "读了《被讨厌的勇气》后，我决定离职"
+    date: "2026-02-22"
+    type: "读书笔记"
+  - title: "一个人去看灌篮高手，我哭得稀里哗啦"
+    date: "2026-03-05"
+    type: "生活随笔"
+  - title: "北京下雨天，我去了一个三人公司面试"
+    date: "2026-03-18"
+    type: "城市观察"
+  - title: "自由职业第100天：我后悔了吗？"
+    date: "2026-04-02"
+    type: "个人经历"
+  - title: "前同事升到P7，深夜发消息说想跑路"
+    date: "2026-04-10"
+    type: "职业观察"
+  - title: "我妈问我到底是做什么工作的"
+    date: "2026-04-15"
+    type: "个人成长"
+  - title: "我发现：人一定要有一个'不为什么'的爱好"
+    date: "2026-04-20"
+    type: "个人成长"
+
+corrections_count: 2
+
+version_history:
+  - version: "v3"
+    date: "2026-04-22"
+    changes:
+      - type: "correction"
+        detail: "Layer 5 +1: 结尾不用煽动性呼告"
+      - type: "correction"
+        detail: "Layer 5 +1: 情绪描述白描化"
+  - version: "v2"
+    date: "2026-04-10"
+    changes:
+      - type: "article_added"
+        detail: "新增《前同事升到P7》"
+      - type: "article_added"
+        detail: "新增《我妈问我》"
+      - type: "style_trend"
+        detail: "Layer 3 基调更偏向'平静叙述'"
+  - version: "v1"
+    date: "2026-04-10"
+    changes:
+      - type: "initial"
+        detail: "从 12 篇文章初始化"
